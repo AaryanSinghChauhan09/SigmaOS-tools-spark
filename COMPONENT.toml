@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-tools-spark"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 description = "SigmaOS Tools Spark - Apache Spark RDD transformation and action engine"
 upstream = []
