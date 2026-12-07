@@ -55,7 +55,6 @@ mod tests {
     }
 }
 
-
 #[cfg(test)]
 mod spark_extra_tests {
     use super::*;
