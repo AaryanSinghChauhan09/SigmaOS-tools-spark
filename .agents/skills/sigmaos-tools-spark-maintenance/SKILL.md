@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tools-spark-maintenance
-description: Maintain SigmaOS-tools-spark (system): SigmaOS Tools Spark - Apache Spark RDD transformation and action engine
+description: "Maintain SigmaOS-tools-spark (system): SigmaOS Tools Spark - Apache Spark RDD transformation and action engine"
 ---
 
 # SigmaOS-tools-spark Maintenance & Parity Skill
