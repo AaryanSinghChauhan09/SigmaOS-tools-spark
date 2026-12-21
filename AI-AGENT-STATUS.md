@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-tools-spark
 - **Description:** SigmaOS Tools Spark - Apache Spark RDD transformation and action engine
-- **Implementation:** Rust crate — 2 source file(s), ~186 LOC
+- **Implementation:** Rust — 3 source file(s), ~196 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
 - **Last commit:** docs: sync generated status/readme from fleet state (2026-12-21)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
