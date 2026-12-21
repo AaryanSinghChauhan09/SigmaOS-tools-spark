@@ -7,7 +7,7 @@ description = "SigmaOS Tools Spark - Apache Spark RDD transformation and action 
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-tools-spark"]
 depends_on = []
 
 [maturity]
