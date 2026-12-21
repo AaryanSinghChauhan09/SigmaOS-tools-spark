@@ -4,7 +4,7 @@ SigmaOS Tools Spark - Apache Spark RDD transformation and action engine
 
 ## Overview
 
-`SigmaOS-tools-spark` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-tools-spark` — SigmaOS Tools Spark - Apache Spark RDD transformation and action engine. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
