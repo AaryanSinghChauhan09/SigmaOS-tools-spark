@@ -2,7 +2,7 @@
 name = "SigmaOS-tools-spark"
 version = "0.1.0"
 edition = "2021"
-description = "Apache Spark RDD lazy transformation and action engine"
+description = "SigmaOS Tools Spark - Apache Spark RDD transformation and action engine"
 license = "GPL-3.0-or-later"
 
 [dependencies]
