@@ -4,7 +4,7 @@ SigmaOS Tools Spark - Apache Spark RDD transformation and action engine
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-tools-spark`
 - **Maturity:** Implemented
 - **Language:** rust
 
