@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-tools-spark` code, tests, manifests, 
 |-------|-------|
 | **Name** | `SigmaOS-tools-spark` |
 | **Kebab** | `tools-spark` |
-| **Description** | SigmaOS Tools Spark - Apache Spark RDD transformation and action engine |
+| **Description** | Apache Spark RDD transformation and action engine |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

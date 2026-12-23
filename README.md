@@ -1,6 +1,6 @@
 # SigmaOS-tools-spark
 
-- **Description:** SigmaOS Tools Spark - Apache Spark RDD transformation and action engine
+- **Description:** Apache Spark RDD transformation and action engine
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~186 non-empty LOC
 - **Tests:** `tests/` present

@@ -1,6 +1,6 @@
 # SigmaOS-tools-spark Component Wiki
 
-SigmaOS Tools Spark - Apache Spark RDD transformation and action engine
+Apache Spark RDD transformation and action engine
 
 ## Component contract
 
